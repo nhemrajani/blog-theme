@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>nontechnicals: a blog theme</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="site-title" href="index.html">nontechnicals<span>.</span></a>
+    <nav>
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="index.html#posts">Posts</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><button id="theme-toggle" type="button">☾ Dark</button></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<section class="hero">
+  <h1>Notes from a non-technical person learning to build.</h1>
+  <p>A small blog theme made with HTML and CSS, with a little JavaScript, about what I'm learning in Yale's MGT 656.</p>
+</section>
+
+<main class="layout">
+  <section id="posts">
+      <article class="post-card">
+        <div class="meta">Sep 14, 2026</div>
+        <h2><a href="posts/what-html-actually-is.html">What HTML actually is</a></h2>
+        <p>Every page in a browser is a set of tags wrapped around content. Once you see the pairs, the web stops looking like magic.</p>
+        <span class="tag">Web basics</span>
+        <a class="read-more" href="posts/what-html-actually-is.html">Read more &rarr;</a>
+      </article>
+      <article class="post-card">
+        <div class="meta">Sep 16, 2026</div>
+        <h2><a href="posts/css-is-a-set-of-rules.html">CSS is a set of rules</a></h2>
+        <p>A selector picks the elements, and the declarations say how they should look. That's most of what CSS is.</p>
+        <span class="tag">Styling</span>
+        <a class="read-more" href="posts/css-is-a-set-of-rules.html">Read more &rarr;</a>
+      </article>
+      <article class="post-card">
+        <div class="meta">Sep 16, 2026</div>
+        <h2><a href="posts/a-little-javascript.html">A little JavaScript</a></h2>
+        <p>HTML and CSS decide how a page looks. JavaScript decides what it does. The dark-mode button on this site is about ten lines.</p>
+        <span class="tag">Interactivity</span>
+        <a class="read-more" href="posts/a-little-javascript.html">Read more &rarr;</a>
+      </article>
+  </section>
+
+  <aside>
+    <div class="widget" id="about">
+      <h3>About</h3>
+      <p>I'm Neeha, a product person and founder finishing a dual degree at Yale SOM and HEC Paris. I write about technology for people who don't come from a technical background.</p>
+    </div>
+    <div class="widget">
+      <h3>Topics</h3>
+      <ul>
+        <li><a href="posts/what-html-actually-is.html">Web basics</a></li>
+        <li><a href="posts/css-is-a-set-of-rules.html">Styling</a></li>
+        <li><a href="posts/a-little-javascript.html">Interactivity</a></li>
+      </ul>
+    </div>
+    <div class="widget">
+      <h3>Elsewhere</h3>
+      <ul>
+        <li><a href="https://neeha.xyz">neeha.xyz</a></li>
+        <li><a href="https://github.com/nhemrajani">GitHub</a></li>
+      </ul>
+    </div>
+  </aside>
+</main>
+<footer>
+  <p>&copy; 2026 Neeharika Hemrajani &middot; Built with HTML and CSS for MGT 656</p>
+  <p>Drafted by Claude (Anthropic), based on the direction of Neeharika Hemrajani</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

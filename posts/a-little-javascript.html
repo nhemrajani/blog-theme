@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A little JavaScript | nontechnicals</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="site-title" href="../index.html">nontechnicals<span>.</span></a>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../index.html#posts" class="active">Posts</a></li>
+        <li><a href="../index.html#about">About</a></li>
+        <li><button id="theme-toggle" type="button">☾ Dark</button></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main class="article">
+  <div class="meta">Sep 16, 2026 &middot; Interactivity</div>
+  <h1>A little JavaScript</h1>
+  <p>JavaScript turns a page into something that responds. The button in the top corner of this blog listens for a click and toggles a <code>dark</code> class on the page body:</p>
+<pre><code>button.addEventListener('click', function () {
+  document.body.classList.toggle('dark');
+});</code></pre>
+<p>The CSS does the rest. When that class is present, the colour variables change and every element that uses them follows.</p>
+<p>That split is the main lesson: keep content, style and behaviour in their own files, each doing one job.</p>
+  <a class="back" href="../index.html">&larr; All posts</a>
+</main>
+<footer>
+  <p>&copy; 2026 Neeharika Hemrajani &middot; Built with HTML and CSS for MGT 656</p>
+  <p>Drafted by Claude (Anthropic), based on the direction of Neeharika Hemrajani</p>
+</footer>
+<script src="../script.js"></script>
+</body>
+</html>

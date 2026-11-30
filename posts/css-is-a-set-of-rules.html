@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CSS is a set of rules | nontechnicals</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="site-title" href="../index.html">nontechnicals<span>.</span></a>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../index.html#posts" class="active">Posts</a></li>
+        <li><a href="../index.html#about">About</a></li>
+        <li><button id="theme-toggle" type="button">☾ Dark</button></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main class="article">
+  <div class="meta">Sep 16, 2026 &middot; Styling</div>
+  <h1>CSS is a set of rules</h1>
+  <p>A CSS rule has two parts. The <strong>selector</strong> picks which elements to style, and the <strong>declarations</strong> inside the braces say how.</p>
+<pre><code>p {
+  font-weight: bold;
+  color: #b4462b;
+}</code></pre>
+<p>Selectors can target a tag (<code>p</code>), a class (<code>.post-card</code>), or an id (<code>#theme-toggle</code>). This blog uses CSS variables, so a single class on the <code>&lt;body&gt;</code> swaps the whole colour scheme between light and dark.</p>
+<p>Layout uses <code>display: grid</code> for the posts-plus-sidebar columns and <code>display: flex</code> for the header. A media query stacks everything into one column on small screens.</p>
+  <a class="back" href="../index.html">&larr; All posts</a>
+</main>
+<footer>
+  <p>&copy; 2026 Neeharika Hemrajani &middot; Built with HTML and CSS for MGT 656</p>
+  <p>Drafted by Claude (Anthropic), based on the direction of Neeharika Hemrajani</p>
+</footer>
+<script src="../script.js"></script>
+</body>
+</html>
